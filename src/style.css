@@ -1,0 +1,73 @@
+/* Variables de marca EcoMarket */
+:root {
+  --eco-green: #198754;
+  --eco-light: #f8f9fa;
+}
+
+.card {
+  transition: all 0.3s cubic-bezier(.25,.8,.25,1);
+  border: none;
+}
+
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.1), 0 10px 10px rgba(0,0,0,0.08) !important;
+}
+
+.bg-success.bg-gradient {
+  background: linear-gradient(135deg, #198754 0%, #20c997 100%) !important;
+  border-bottom: 5px solid #ffc107;
+}
+
+.card-img-top {
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .display-4 {
+    font-size: 2.5rem;
+    text-align: center;
+  }
+}
+
+:root {
+    --bg-color: #f0f4f0; /* Un verde muy claro orgánico */
+}
+
+  body {
+    background-image: url('./assets/fondo.avif'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+.titulo-impacto {
+   
+    background: linear-gradient(90deg, #cbd7cb 0%, #07f180 100%);   
+    background-clip: text; 
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 3.5rem;
+    letter-spacing: -2px;
+    filter: drop-shadow(3px 3px 5px rgba(30, 26, 26, 0.3));
+}
+#inputBusqueda:focus {
+    border-color: #0056b3;
+    box-shadow: none;
+}
+
+.input-group-text {
+    font-size: 1.5rem;
+    padding-left: 15px;
+}
+
+/* Transición suave al filtrar */
+.item-producto {
+    transition: all 0.3s ease;
+}
